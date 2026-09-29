@@ -1,6 +1,6 @@
 # 🧮 optionslab
 
-**Three independent option pricing engines that must agree.** Black–Scholes closed form (analysis), Cox–Ross–Rubinstein binomial trees (discrete lattice), and Monte Carlo with antithetic variates (stochastic simulation) — sharing no code beyond arithmetic. If three unrelated methods produce the same number to four decimals, the number is right. That cross-validation *is* the test suite.
+**Three independent option pricing engines that must agree.** Black–Scholes closed form (analysis), Cox–Ross–Rubinstein binomial trees (discrete lattice), and Monte Carlo with antithetic variates (stochastic simulation) — sharing no code beyond arithmetic. If three unrelated methods land on the same number (the lattice within 0.005 of the closed form, Monte Carlo within three standard errors), the number is very likely right. That cross-validation *is* the test suite.
 
 ![Three engines converge on one price](docs/convergence.png)
 
@@ -9,7 +9,7 @@ Plus the full risk toolkit: **all five Greeks** (verified against finite differe
 ## 🚀 Quickstart
 
 ```bash
-pip install git+https://github.com/hilothefunnydog123-coder/optionslab.git
+pip install git+https://github.com/NeilGilani/optionslab.git
 
 optionslab price --kind call --spot 100 --strike 100 --vol 0.20 --rate 0.05 --tte 1
 ```
